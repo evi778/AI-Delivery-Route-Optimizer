@@ -1,0 +1,378 @@
+{
+  "best": {
+    "d01": [
+      "driver-B",
+      "van-M"
+    ],
+    "d02": [
+      "driver-A",
+      "van-L"
+    ],
+    "d03": [
+      "driver-A",
+      "van-L"
+    ],
+    "d04": [
+      "driver-A",
+      "van-L"
+    ],
+    "d05": [
+      "driver-B",
+      "van-M"
+    ],
+    "d06": [
+      "driver-A",
+      "van-L"
+    ],
+    "d07": [
+      "driver-A",
+      "van-L"
+    ],
+    "d08": [
+      "driver-A",
+      "van-L"
+    ]
+  },
+  "all": [
+    {
+      "d01": [
+        "driver-B",
+        "van-L"
+      ],
+      "d02": [
+        "driver-B",
+        "van-L"
+      ],
+      "d03": [
+        "driver-A",
+        "van-M"
+      ],
+      "d04": [
+        "driver-A",
+        "van-M"
+      ],
+      "d05": [
+        "driver-A",
+        "van-M"
+      ],
+      "d06": [
+        "driver-B",
+        "van-L"
+      ],
+      "d07": [
+        "driver-B",
+        "van-L"
+      ],
+      "d08": [
+        "driver-B",
+        "van-L"
+      ]
+    },
+    {
+      "d01": [
+        "driver-A",
+        "van-M"
+      ],
+      "d02": [
+        "driver-B",
+        "van-L"
+      ],
+      "d03": [
+        "driver-A",
+        "van-M"
+      ],
+      "d04": [
+        "driver-B",
+        "van-L"
+      ],
+      "d05": [
+        "driver-A",
+        "van-M"
+      ],
+      "d06": [
+        "driver-A",
+        "van-M"
+      ],
+      "d07": [
+        "driver-B",
+        "van-L"
+      ],
+      "d08": [
+        "driver-A",
+        "van-M"
+      ]
+    },
+    {
+      "d01": [
+        "driver-A",
+        "van-L"
+      ],
+      "d02": [
+        "driver-B",
+        "car"
+      ],
+      "d03": [
+        "driver-A",
+        "van-L"
+      ],
+      "d04": [
+        "driver-B",
+        "car"
+      ],
+      "d05": [
+        "driver-A",
+        "van-L"
+      ],
+      "d06": [
+        "driver-A",
+        "van-L"
+      ],
+      "d07": [
+        "driver-B",
+        "car"
+      ],
+      "d08": [
+        "driver-A",
+        "van-L"
+      ]
+    },
+    {
+      "d01": [
+        "driver-A",
+        "van-M"
+      ],
+      "d02": [
+        "driver-B",
+        "car"
+      ],
+      "d03": [
+        "driver-A",
+        "van-M"
+      ],
+      "d04": [
+        "driver-B",
+        "car"
+      ],
+      "d05": [
+        "driver-A",
+        "van-M"
+      ],
+      "d06": [
+        "driver-A",
+        "van-M"
+      ],
+      "d07": [
+        "driver-B",
+        "car"
+      ],
+      "d08": [
+        "driver-A",
+        "van-M"
+      ]
+    },
+    {
+      "d01": [
+        "driver-A",
+        "van-M"
+      ],
+      "d02": [
+        "driver-B",
+        "van-L"
+      ],
+      "d03": [
+        "driver-B",
+        "van-L"
+      ],
+      "d04": [
+        "driver-A",
+        "van-M"
+      ],
+      "d05": [
+        "driver-A",
+        "van-M"
+      ],
+      "d06": [
+        "driver-A",
+        "van-M"
+      ],
+      "d07": [
+        "driver-A",
+        "van-M"
+      ],
+      "d08": [
+        "driver-B",
+        "van-L"
+      ]
+    },
+    {
+      "d01": [
+        "driver-B",
+        "van-M"
+      ],
+      "d02": [
+        "driver-A",
+        "van-L"
+      ],
+      "d03": [
+        "driver-A",
+        "van-L"
+      ],
+      "d04": [
+        "driver-A",
+        "van-L"
+      ],
+      "d05": [
+        "driver-A",
+        "van-L"
+      ],
+      "d06": [
+        "driver-A",
+        "van-L"
+      ],
+      "d07": [
+        "driver-A",
+        "van-L"
+      ],
+      "d08": [
+        "driver-A",
+        "van-L"
+      ]
+    },
+    {
+      "d01": [
+        "driver-B",
+        "van-M"
+      ],
+      "d02": [
+        "driver-A",
+        "van-L"
+      ],
+      "d03": [
+        "driver-A",
+        "van-L"
+      ],
+      "d04": [
+        "driver-A",
+        "van-L"
+      ],
+      "d05": [
+        "driver-B",
+        "van-M"
+      ],
+      "d06": [
+        "driver-A",
+        "van-L"
+      ],
+      "d07": [
+        "driver-A",
+        "van-L"
+      ],
+      "d08": [
+        "driver-A",
+        "van-L"
+      ]
+    },
+    {
+      "d01": [
+        "driver-A",
+        "car"
+      ],
+      "d02": [
+        "driver-B",
+        "van-M"
+      ],
+      "d03": [
+        "driver-B",
+        "van-M"
+      ],
+      "d04": [
+        "driver-B",
+        "van-M"
+      ],
+      "d05": [
+        "driver-B",
+        "van-M"
+      ],
+      "d06": [
+        "driver-B",
+        "van-M"
+      ],
+      "d07": [
+        "driver-A",
+        "car"
+      ],
+      "d08": [
+        "driver-A",
+        "car"
+      ]
+    },
+    {
+      "d01": [
+        "driver-B",
+        "van-L"
+      ],
+      "d02": [
+        "driver-A",
+        "van-M"
+      ],
+      "d03": [
+        "driver-B",
+        "van-L"
+      ],
+      "d04": [
+        "driver-B",
+        "van-L"
+      ],
+      "d05": [
+        "driver-B",
+        "van-L"
+      ],
+      "d06": [
+        "driver-A",
+        "van-M"
+      ],
+      "d07": [
+        "driver-B",
+        "van-L"
+      ],
+      "d08": [
+        "driver-B",
+        "van-L"
+      ]
+    },
+    {
+      "d01": [
+        "driver-B",
+        "van-M"
+      ],
+      "d02": [
+        "driver-B",
+        "van-M"
+      ],
+      "d03": [
+        "driver-A",
+        "van-L"
+      ],
+      "d04": [
+        "driver-A",
+        "van-L"
+      ],
+      "d05": [
+        "driver-A",
+        "van-L"
+      ],
+      "d06": [
+        "driver-A",
+        "van-L"
+      ],
+      "d07": [
+        "driver-A",
+        "van-L"
+      ],
+      "d08": [
+        "driver-A",
+        "van-L"
+      ]
+    }
+  ]
+}

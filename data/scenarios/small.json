@@ -1,0 +1,59 @@
+{
+  "name": "small",
+  "depot": 1576531472,
+  "deliveries": [
+    {
+      "id": "delivery_1",
+      "customer": "Yard Kumanovo",
+      "packages": 25,
+      "node": 1547414714,
+      "opens": 540,
+      "closes": 900,
+      "service": 30
+    },
+    {
+      "id": "delivery_2",
+      "customer": "Restoran Golden Palace",
+      "packages": 5,
+      "node": 3509513739,
+      "opens": 1020,
+      "closes": 1260,
+      "service": 20
+    },
+    {
+      "id": "delivery_3",
+      "customer": "Restoran Exclusive",
+      "packages": 45,
+      "node": 1775576600,
+      "opens": 600,
+      "closes": 960,
+      "service": 45
+    }
+  ],
+  "drivers": [
+    {
+      "id": "Driver-A",
+      "start": 480,
+      "end": 960
+    },
+    {
+      "id": "Driver-B",
+      "start": 600,
+      "end": 1080
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "V1",
+      "capacity": 50
+    },
+    {
+      "id": "V2",
+      "capacity": 30
+    },
+    {
+      "id": "V3",
+      "capacity": 20
+    }
+  ]
+}

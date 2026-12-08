@@ -1,0 +1,46 @@
+{
+  "best": {
+    "delivery_3": [
+      "Driver-A",
+      "V1"
+    ],
+    "delivery_1": [
+      "Driver-B",
+      "V2"
+    ],
+    "delivery_2": [
+      "Driver-B",
+      "V2"
+    ]
+  },
+  "all": [
+    {
+      "delivery_3": [
+        "Driver-B",
+        "V1"
+      ],
+      "delivery_2": [
+        "Driver-B",
+        "V1"
+      ],
+      "delivery_1": [
+        "Driver-A",
+        "V2"
+      ]
+    },
+    {
+      "delivery_3": [
+        "Driver-A",
+        "V1"
+      ],
+      "delivery_1": [
+        "Driver-B",
+        "V2"
+      ],
+      "delivery_2": [
+        "Driver-B",
+        "V2"
+      ]
+    }
+  ]
+}

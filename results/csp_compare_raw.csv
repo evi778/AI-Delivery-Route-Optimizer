@@ -1,0 +1,61 @@
+scenario,solver,seed,found,valid,seconds,timeout
+small,Backtracking + forward check,0,True,True,0.00013870000839233398,False
+small,Backtracking + forward check,1,True,True,0.0001393999846186489,False
+small,Backtracking + forward check,2,True,True,0.00014210000517778099,False
+small,Backtracking + forward check,3,True,True,0.00014109999756328762,False
+small,Backtracking + forward check,4,True,True,0.00013610001769848168,False
+small,Backtracking (no fwd check),0,True,True,0.00012639997294172645,False
+small,Backtracking (no fwd check),1,True,True,0.00012149999383836985,False
+small,Backtracking (no fwd check),2,True,True,0.00012500002048909664,False
+small,Backtracking (no fwd check),3,True,True,0.00011999998241662979,False
+small,Backtracking (no fwd check),4,True,True,0.00012260000221431255,False
+small,RecursiveBacktracking,0,True,True,0.00014700001338496804,False
+small,RecursiveBacktracking,1,True,True,0.00014180000289343297,False
+small,RecursiveBacktracking,2,True,True,0.0001385000068694353,False
+small,RecursiveBacktracking,3,True,True,0.00013949998538009822,False
+small,RecursiveBacktracking,4,True,True,0.00014719998580403626,False
+small,MinConflicts,0,True,True,0.0001613000058569014,False
+small,MinConflicts,1,True,True,0.00016759999562054873,False
+small,MinConflicts,2,True,True,0.000155999994603917,False
+small,MinConflicts,3,True,True,0.00016709999181330204,False
+small,MinConflicts,4,True,True,0.0001435000158380717,False
+medium,Backtracking + forward check,0,True,True,0.00033740000799298286,False
+medium,Backtracking + forward check,1,True,True,0.00033740000799298286,False
+medium,Backtracking + forward check,2,True,True,0.00036189999082125723,False
+medium,Backtracking + forward check,3,True,True,0.0003603000077418983,False
+medium,Backtracking + forward check,4,True,True,0.00033889999031089246,False
+medium,Backtracking (no fwd check),0,True,True,0.0002724000078160316,False
+medium,Backtracking (no fwd check),1,True,True,0.0002744999947026372,False
+medium,Backtracking (no fwd check),2,True,True,0.0002868000010494143,False
+medium,Backtracking (no fwd check),3,True,True,0.00027910000062547624,False
+medium,Backtracking (no fwd check),4,True,True,0.00026290002278983593,False
+medium,RecursiveBacktracking,0,True,True,0.0003532000118866563,False
+medium,RecursiveBacktracking,1,True,True,0.00045250001130625606,False
+medium,RecursiveBacktracking,2,True,True,0.00034180001239292324,False
+medium,RecursiveBacktracking,3,True,False,0.000467699981527403,False
+medium,RecursiveBacktracking,4,True,True,0.000438000017311424,False
+medium,MinConflicts,0,True,False,0.0006084000051487237,False
+medium,MinConflicts,1,True,True,0.0031435000128112733,False
+medium,MinConflicts,2,True,True,0.0009394999942742288,False
+medium,MinConflicts,3,True,True,0.000530999997863546,False
+medium,MinConflicts,4,True,True,0.0010180000099353492,False
+large,Backtracking + forward check,0,True,True,0.0019500000053085387,False
+large,Backtracking + forward check,1,True,True,0.0019209999882150441,False
+large,Backtracking + forward check,2,True,False,0.0018168999813497066,False
+large,Backtracking + forward check,3,True,True,0.4025044000009075,False
+large,Backtracking + forward check,4,True,True,0.3499026999925263,False
+large,Backtracking (no fwd check),0,True,True,0.0013862999912817031,False
+large,Backtracking (no fwd check),1,True,True,0.001568900013808161,False
+large,Backtracking (no fwd check),2,True,False,0.0013764000032097101,False
+large,Backtracking (no fwd check),3,True,True,0.26201490001403727,False
+large,Backtracking (no fwd check),4,True,True,0.2840308000158984,False
+large,RecursiveBacktracking,0,False,False,30.0,True
+large,RecursiveBacktracking,1,True,True,0.001983200025279075,False
+large,RecursiveBacktracking,2,True,False,0.002003300003707409,False
+large,RecursiveBacktracking,3,True,True,0.001898799993796274,False
+large,RecursiveBacktracking,4,True,False,1.2564389000181109,False
+large,MinConflicts,0,True,True,0.16617760001099668,False
+large,MinConflicts,1,True,True,2.794794700021157,False
+large,MinConflicts,2,True,True,0.8345733000023756,False
+large,MinConflicts,3,True,True,3.2782614000025205,False
+large,MinConflicts,4,True,False,0.04727790001197718,False

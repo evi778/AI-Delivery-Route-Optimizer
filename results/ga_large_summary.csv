@@ -1,0 +1,6 @@
+method,cost_mean,cost_std,cost_best,late_min,km,seconds
+GA,265.0,0.0,265.0,0.0,59.3,1.7
+GA seeded (EDF+NN),265.0,0.0,265.0,0.0,59.2,3.1
+EDF,290.4,,290.4,0.0,59.8,0.0
+Random,107399.8,50742.7,344.4,1070.5,62.1,0.0
+Nearest neighbor,154359.7,,154359.7,1539.8,48.1,0.0

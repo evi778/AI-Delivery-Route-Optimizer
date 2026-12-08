@@ -1,0 +1,7 @@
+method,cost_mean,cost_std,cost_best,late_min,km,seconds,gap_to_optimum_%
+Brute force (optimum),261.5,,261.5,0.0,10.9,0.0,0.0
+EDF,261.5,,261.5,0.0,10.9,0.0,0.0
+GA,261.5,0.0,261.5,0.0,10.9,0.0,0.0
+GA seeded (EDF+NN),261.5,0.0,261.5,0.0,10.9,0.0,0.0
+Nearest neighbor,261.5,,261.5,0.0,10.9,0.0,0.0
+Random,10155.8,8800.3,261.5,98.9,11.2,0.0,3784.0

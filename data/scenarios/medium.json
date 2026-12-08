@@ -1,0 +1,104 @@
+{
+  "name": "medium",
+  "depot": 1576531472,
+  "deliveries": [
+    {
+      "id": "d01",
+      "customer": "Office 01",
+      "packages": 3,
+      "node": 1908423909,
+      "opens": 545,
+      "closes": 810,
+      "service": 5
+    },
+    {
+      "id": "d02",
+      "customer": "Restaurant 02",
+      "packages": 12,
+      "node": 2520861801,
+      "opens": 690,
+      "closes": 990,
+      "service": 25
+    },
+    {
+      "id": "d03",
+      "customer": "Home 03",
+      "packages": 1,
+      "node": 11084375228,
+      "opens": 940,
+      "closes": 1175,
+      "service": 5
+    },
+    {
+      "id": "d04",
+      "customer": "Home 04",
+      "packages": 1,
+      "node": 1775574274,
+      "opens": 905,
+      "closes": 1090,
+      "service": 10
+    },
+    {
+      "id": "d05",
+      "customer": "Office 05",
+      "packages": 4,
+      "node": 2529555925,
+      "opens": 635,
+      "closes": 935,
+      "service": 10
+    },
+    {
+      "id": "d06",
+      "customer": "Restaurant 06",
+      "packages": 12,
+      "node": 2527928847,
+      "opens": 585,
+      "closes": 785,
+      "service": 30
+    },
+    {
+      "id": "d07",
+      "customer": "Cafe 07",
+      "packages": 2,
+      "node": 2520895633,
+      "opens": 545,
+      "closes": 820,
+      "service": 15
+    },
+    {
+      "id": "d08",
+      "customer": "Shop 08",
+      "packages": 9,
+      "node": 638336010,
+      "opens": 690,
+      "closes": 1085,
+      "service": 15
+    }
+  ],
+  "drivers": [
+    {
+      "id": "driver-A",
+      "start": 480,
+      "end": 960
+    },
+    {
+      "id": "driver-B",
+      "start": 600,
+      "end": 1080
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "van-L",
+      "capacity": 50
+    },
+    {
+      "id": "van-M",
+      "capacity": 30
+    },
+    {
+      "id": "car",
+      "capacity": 20
+    }
+  ]
+}

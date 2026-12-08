@@ -1,0 +1,8 @@
+osmnx>=2.0
+networkx>=3.0
+numpy
+pandas
+matplotlib
+python-constraint>=1.4,<2
+pygad>=3.3
+pytest
