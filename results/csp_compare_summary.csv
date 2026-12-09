@@ -1,8 +1,8 @@
 scenario,solver,success_rate,timeouts,mean_s,max_s
-large,Backtracking (no fwd check),0.8,0,0.11,0.284
-large,Backtracking + forward check,0.8,0,0.152,0.403
-large,MinConflicts,0.8,0,1.424,3.278
-large,RecursiveBacktracking,0.4,1,6.252,30.0
+large,Backtracking (no fwd check),0.8,0,0.111,0.285
+large,Backtracking + forward check,0.8,0,0.155,0.399
+large,MinConflicts,0.8,0,1.882,4.739
+large,RecursiveBacktracking,0.4,1,6.26,30.0
 medium,Backtracking (no fwd check),1.0,0,0.0,0.0
 medium,Backtracking + forward check,1.0,0,0.0,0.0
 medium,MinConflicts,0.8,0,0.001,0.003
